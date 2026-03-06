@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-primary: "HankenGrotesk-Variable", sans-serif;
+  --color-primary: var(--color-neutral-800);
+  --color-secondary: var(--color-neutral-600);
+
+  --shadow-custom: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+@layer base {
+  body {
+    @apply font-primary;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply text-neutral-800 antialiased transition-colors duration-300 ease-in-out dark:text-neutral-200;
+}
