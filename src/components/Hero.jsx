@@ -18,7 +18,8 @@ import { Send } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Hero = () => {
-  const resumeLink = "https://example.com/your-resume";
+  const resumeLink =
+    "https://drive.google.com/file/d/1R670FfIkE1SkLPhy0GDITP_Ay6zlVvFv/view?usp=sharing";
 
   const techStack = [
     { name: "TypeScript", icon: TSIcon },
